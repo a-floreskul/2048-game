@@ -4,4 +4,7 @@ module.exports = {
     ecmaVersion: 2022,
     sourceType: 'module',
   },
+  rules: {
+    indent: 'off',
+  },
 };

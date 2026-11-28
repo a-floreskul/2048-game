@@ -20,10 +20,10 @@ class Game {
    */
 
   static Status = {
-    IDLE: 'idle',
-    PLAYING: 'playing',
-    WIN: 'win',
-    LOSE: 'lose',
+    IDLE: "idle",
+    PLAYING: "playing",
+    WIN: "win",
+    LOSE: "lose",
   };
 
   constructor(initialState) {
